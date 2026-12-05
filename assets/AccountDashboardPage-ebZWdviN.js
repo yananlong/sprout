@@ -1,0 +1,2 @@
+import{F as e}from"./index-NiUbVXVe.js";var t=e();function n(){return(0,t.jsxs)(`div`,{className:`mx-auto max-w-lg space-y-4 pb-8`,children:[(0,t.jsx)(`h1`,{className:`text-xl font-semibold text-stone-900 dark:text-stone-50`,children:`Dashboard`}),(0,t.jsx)(`p`,{className:`text-sm text-stone-500`,children:`Coming soon.`})]})}export{n as AccountDashboardPage};
+//# sourceMappingURL=AccountDashboardPage-ebZWdviN.js.map

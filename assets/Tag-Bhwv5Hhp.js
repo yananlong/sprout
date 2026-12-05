@@ -1,2 +1,0 @@
-import{F as e}from"./index-D9mG_MAA.js";var t=e();function n({children:e}){return(0,t.jsx)(`span`,{className:`rounded-full bg-stone-500/10 px-2 py-0.5 text-[10px] font-bold uppercase tracking-wider text-stone-500 dark:bg-white/10 dark:text-stone-400`,children:e})}export{n as t};
-//# sourceMappingURL=Tag-Bhwv5Hhp.js.map

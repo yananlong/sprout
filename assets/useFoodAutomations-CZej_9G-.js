@@ -1,0 +1,2 @@
+import{P as e,dt as t,ht as n}from"./index-_Eg5PmCI.js";import{f as r}from"./habitsService-DApZsCo_.js";import{a as i,s as a}from"./foodAutomationService-CClr4-TK.js";var o=n(t(),1);function s(){let{user:t}=e(),[n,i]=(0,o.useState)([]);return(0,o.useEffect)(()=>{if(t)return r(t.uid,i)},[t]),n}function c(){let{user:t}=e(),[n,r]=(0,o.useState)([]);return(0,o.useEffect)(()=>{if(t)return i(t.uid),a(t.uid,r)},[t]),n}export{s as n,c as t};
+//# sourceMappingURL=useFoodAutomations-CZej_9G-.js.map

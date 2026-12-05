@@ -1,0 +1,2 @@
+import{_ as e}from"./index-_Eg5PmCI.js";var t=new Set;function n(n){let r=new Map;return i=>{let a=r.get(i);return a||(a={resource:e(()=>n(i)),subscribers:0},r.set(i,a),t.add(a)),a}}function r(e,t,n){e.subscribers+=1;let r=e.resource.subscribe(n,e=>{console.error(`[social] ${t} failed:`,e)});return()=>{--e.subscribers,r()}}function i(){for(let e of t)e.subscribers>0&&e.resource.refresh().catch(()=>void 0)}export{i as n,r,n as t};
+//# sourceMappingURL=socialLive-DZN17rs8.js.map

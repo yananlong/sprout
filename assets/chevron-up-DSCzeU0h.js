@@ -1,2 +1,0 @@
-import{D as e}from"./index-_Eg5PmCI.js";var t={name:`chevron-up`,size:24,node:[[`path`,{d:`m18 15-6-6-6 6`,key:`153udz`}]]};t.node;var n=e(t);export{n as t};
-//# sourceMappingURL=chevron-up-DSCzeU0h.js.map

@@ -1,2 +1,0 @@
-import{t as e}from"./MarkdownView-6LWJgsk1.js";import{F as t}from"./index-_Eg5PmCI.js";var n=t();function r(e){return{profiles:{},loading:!1}}function i(e){return e?e.handle?`@${e.handle}`:e.profileDisplayName||e.displayName||`Member`:`Member`}async function a(e){return[]}function o({markdown:t}){return(0,n.jsx)(e,{markdown:t})}function s(e){return null}export{r as a,i,s as n,a as r,o as t};
-//# sourceMappingURL=socialStubs-CUTdAI38.js.map

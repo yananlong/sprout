@@ -1,2 +1,0 @@
-import{A as e,k as t}from"./index-_Eg5PmCI.js";function n(e){return Math.min(76,Math.max(24,e))}var r=e()(t(e=>({sidebarOpen:!1,setSidebarOpen:t=>e({sidebarOpen:t}),lastView:`list`,setLastView:t=>e({lastView:t}),lastBookId:null,setLastBookId:t=>e({lastBookId:t}),listSplitPct:50,setListSplitPct:t=>e({listSplitPct:n(t)})}),{name:`wellness-journal-ui-v1`,partialize:e=>({lastView:e.lastView,lastBookId:e.lastBookId,listSplitPct:e.listSplitPct})}));export{r as t};
-//# sourceMappingURL=journalStore-DojNSyWi.js.map

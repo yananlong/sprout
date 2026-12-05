@@ -1,0 +1,2 @@
+import{P as e,dt as t,ht as n}from"./index-BcHmxJjC.js";import{f as r}from"./languagesService-Bkgh0rRr.js";import{a as i}from"./languageAutomationService-DM_7Zuf_.js";var a=n(t(),1);function o(){let{user:t}=e(),[n,i]=(0,a.useState)([]);return(0,a.useEffect)(()=>{if(t)return r(t.uid,i)},[t]),n}function s(){let{user:t}=e(),[n,r]=(0,a.useState)([]);return(0,a.useEffect)(()=>{if(t)return i(t.uid,r)},[t]),n}export{o as n,s as t};
+//# sourceMappingURL=useLanguageAutomations-BnEEjxE5.js.map

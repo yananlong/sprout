@@ -1,0 +1,2 @@
+function e(e){let t=Math.max(0,Math.floor(e)),n=Math.floor(t/3600),r=Math.floor(t%3600/60),i=t%60,a=e=>String(e).padStart(2,`0`);return n>0?`${n}:${a(r)}:${a(i)}`:`${a(r)}:${a(i)}`}function t(e){let t=e.trim();if(!t)return null;let n=t.split(`:`).map(e=>parseInt(e.trim(),10));return n.some(e=>Number.isNaN(e)||e<0)?null:n.length===2?n[0]*60+n[1]:n.length===3?n[0]*3600+n[1]*60+n[2]:null}export{t as n,e as t};
+//# sourceMappingURL=formatDuration-DvRrRrRd.js.map

@@ -1,0 +1,2 @@
+import{d as e,u as t}from"./format-BjjRsx28.js";function n(n,r,i){let a=t(n,i?.in);return isNaN(r)?e(i?.in||n,NaN):(r&&a.setDate(a.getDate()+r),a)}function r(e,t,r){return n(e,-t,r)}export{n,r as t};
+//# sourceMappingURL=subDays-DhZ6C3eP.js.map

@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 1000" width="1600" height="1000" role="img">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#eff6ff" />
+      <stop offset="55%" stop-color="#e0f2fe" />
+      <stop offset="100%" stop-color="#ccfbf1" />
+    </linearGradient>
+  </defs>
+  <rect width="1600" height="1000" fill="url(#bg)" />
+  <g fill="none" stroke="#7dd3fc" stroke-opacity="0.5" stroke-width="2">
+    <rect x="80" y="80" width="1440" height="840" rx="28" />
+    <line x1="80" y1="200" x2="1520" y2="200" />
+  </g>
+  <g fill="#0ea5e9" fill-opacity="0.28">
+    <circle cx="140" cy="140" r="14" />
+    <circle cx="184" cy="140" r="14" />
+    <circle cx="228" cy="140" r="14" />
+  </g>
+  <g fill="#38bdf8" fill-opacity="0.25">
+    <rect x="128" y="256" width="1344" height="200" rx="24" />
+    <rect x="128" y="488" width="656" height="372" rx="24" />
+    <rect x="816" y="488" width="656" height="372" rx="24" />
+  </g>
+  <text x="800" y="500" text-anchor="middle" font-family="ui-sans-serif, system-ui, -apple-system, Segoe UI, sans-serif" font-size="72" font-weight="600" fill="#0c4a6e" fill-opacity="0.75">Screenshot 2</text>
+  <text x="800" y="566" text-anchor="middle" font-family="ui-sans-serif, system-ui, -apple-system, Segoe UI, sans-serif" font-size="34" fill="#0c4a6e" fill-opacity="0.5">Replace public/screenshots/placeholder-2.svg</text>
+</svg>

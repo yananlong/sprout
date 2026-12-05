@@ -1,0 +1,2 @@
+import{u as e}from"./format-BjjRsx28.js";import{t}from"./endOfDay-D32iIfkt.js";function n(e){return t(Date.now(),e)}function r(t,n){return+e(t)>+e(n)}export{n,r as t};
+//# sourceMappingURL=isAfter-Ca2SUUOY.js.map

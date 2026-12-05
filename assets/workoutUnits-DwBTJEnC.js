@@ -1,0 +1,2 @@
+var e=2.2046226218;function t(t,n){return t==null?null:i(n===`kg`?t:t*e)}function n(t,n){return t==null?null:n===`kg`?t:i(t/e)}function r(e){return e===`kg`?`kg`:`lb`}function i(e){return Math.round(e*10)/10}function a(e){let t=Number(e.replace(`,`,`.`));return!Number.isFinite(t)||t<0?null:i(t)}function o(e){let t=Number(e);return!Number.isFinite(t)||t<0?null:Math.round(t)}export{r as a,a as i,t as n,o as r,n as t};
+//# sourceMappingURL=workoutUnits-DwBTJEnC.js.map

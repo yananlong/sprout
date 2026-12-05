@@ -1,0 +1,2 @@
+function e(e,t,n,r,i,a,o,s,c=0){let l=Math.ceil(r/2),u=e.createImageData(l*2,l*2),d=u.data,f=Math.cos(i),p=Math.sin(i),m=Math.PI*2*a,h=2*o*o;for(let e=0;e<l*2;e++){let t=e-l;for(let n=0;n<l*2;n++){let r=n-l,i=Math.exp(-(r*r+t*t)/h),a=r*f+t*p,o=i*Math.cos(m*a+c),u=Math.round(128+o*s*127),g=(e*l*2+n)*4;d[g]=u,d[g+1]=u,d[g+2]=u,d[g+3]=Math.round(i*255)}}e.putImageData(u,Math.round(t-l),Math.round(n-l))}export{e as t};
+//# sourceMappingURL=gabor-DW1_PgAz.js.map

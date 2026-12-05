@@ -1,0 +1,2 @@
+var e={};function t(t){return{profiles:e}}function n(e){return e?e.handle?`@${e.handle}`:e.profileDisplayName?e.profileDisplayName:e.displayName||`Anonymous`:`Your friend`}function r(e,t){return t([]),()=>{}}async function i(e,t){}async function a(e){return[]}async function o(e){return[]}async function s(e){return[]}export{a,i,s as n,r as o,n as r,t as s,o as t};
+//# sourceMappingURL=socialStubs-C51a4f0W.js.map

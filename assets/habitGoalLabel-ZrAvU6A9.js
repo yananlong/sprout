@@ -1,0 +1,2 @@
+import{h as e}from"./types-Cpf7zS-l.js";import{t}from"./formatDuration-DvRrRrRd.js";function n(n){let r=e(n.type);return n.unit===`time`?`${t(n.target)} / ${r}`:`${n.target}× / ${r}`}export{n as t};
+//# sourceMappingURL=habitGoalLabel-ZrAvU6A9.js.map

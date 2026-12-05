@@ -1,5 +1,7 @@
-# sprout
+# Sprout demo
 
-Published demo of the Sprout frontend, served at https://yananlong.github.io/sprout/.
+Built files only for the Sprout web app demo, served by GitHub Pages at
+https://yananlong.github.io/sprout/. No source and no source maps live here.
 
-This repository holds built files only. The source lives elsewhere; do not commit source or source maps here.
+This build is the new web client with the Sprout design. It has no backend
+yet: sign-in and data need the API, which comes with the Firebase deployment.

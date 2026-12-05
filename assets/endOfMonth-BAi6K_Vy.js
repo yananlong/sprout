@@ -1,0 +1,2 @@
+import{u as e}from"./format-BjjRsx28.js";function t(t,n){let r=e(t,n?.in),i=r.getMonth();return r.setFullYear(r.getFullYear(),i+1,0),r.setHours(23,59,59,999),r}export{t};
+//# sourceMappingURL=endOfMonth-BAi6K_Vy.js.map

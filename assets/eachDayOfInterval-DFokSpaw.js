@@ -1,0 +1,2 @@
+import{d as e,o as t}from"./format-BjjRsx28.js";function n(e,n){let[r,i]=t(e,n.start,n.end);return{start:r,end:i}}function r(t,r){let{start:i,end:a}=n(r?.in,t),o=+i>+a,s=o?+i:+a,c=o?a:i;c.setHours(0,0,0,0);let l=r?.step??1;if(!l)return[];l<0&&(l=-l,o=!o);let u=[];for(;+c<=s;)u.push(e(i,c)),c.setDate(c.getDate()+l),c.setHours(0,0,0,0);return o?u.reverse():u}export{n,r as t};
+//# sourceMappingURL=eachDayOfInterval-DFokSpaw.js.map

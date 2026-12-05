@@ -1,0 +1,2 @@
+var e=[`Charter`],t=[`system-ui`,`-apple-system`,`BlinkMacSystemFont`,`Segoe UI`,`Roboto`,`Oxygen`,`Ubuntu`,`Cantarell`,`Fira Sans`,`Droid Sans`,`Helvetica Neue`,`sans-serif`,`Arial`,`Georgia`,`Times New Roman`,`Verdana`],n=[],r=[`Helvetica`,`Courier New`,`Palatino`,`Garamond`,`Bookman`,`Comic Sans MS`,`Trebuchet MS`,`Arial Black`,`Impact`,`System UI`];[...e,...t,...r];export{n,t as r,e as t};
+//# sourceMappingURL=fonts-Dg735YI1.js.map

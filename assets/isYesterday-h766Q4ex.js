@@ -1,0 +1,2 @@
+import{d as e}from"./format-BjjRsx28.js";import{t}from"./subDays-DhZ6C3eP.js";import{t as n}from"./constructNow-B-Rl7l6Y.js";import{t as r}from"./isSameDay-CxhZo6AE.js";function i(t,i){return r(e(i?.in||t,t),n(i?.in||t))}function a(i,a){return r(e(a?.in||i,i),t(n(a?.in||i),1))}export{i as n,a as t};
+//# sourceMappingURL=isYesterday-h766Q4ex.js.map

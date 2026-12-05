@@ -1,2 +1,0 @@
-import{P as e,dt as t,ht as n}from"./index-DDPD_xAE.js";import{f as r}from"./habitsService-BhCDLGVd.js";import{a as i,s as a}from"./foodAutomationService-DVHF9tgb.js";var o=n(t(),1);function s(){let{user:t}=e(),[n,i]=(0,o.useState)([]);return(0,o.useEffect)(()=>{if(t)return r(t.uid,i)},[t]),n}function c(){let{user:t}=e(),[n,r]=(0,o.useState)([]);return(0,o.useEffect)(()=>{if(t)return i(t.uid),a(t.uid,r)},[t]),n}export{s as n,c as t};
-//# sourceMappingURL=useFoodAutomations-8Q48SHP5.js.map

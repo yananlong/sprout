@@ -1,2 +1,0 @@
-import{F as e,dt as t,ht as n}from"./index-DDPD_xAE.js";var r=n(t(),1),i=e();function a({on:e,onChange:t,label:n,showLabel:a=!1,disabled:o=!1,className:s=``}){let c=(0,r.useId)();return(0,i.jsxs)(`div`,{className:[`ios-toggle`,s].filter(Boolean).join(` `),children:[(0,i.jsx)(`input`,{id:c,type:`checkbox`,checked:e,disabled:o,onChange:e=>t(e.target.checked),"aria-label":a?void 0:n}),(0,i.jsx)(`label`,{htmlFor:c,children:a?n:null})]})}export{a as t};
-//# sourceMappingURL=Toggle-B2Y4Vj31.js.map

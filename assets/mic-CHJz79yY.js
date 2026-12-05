@@ -1,2 +1,0 @@
-import{D as e}from"./index-BcHmxJjC.js";var t={name:`cloud`,size:24,node:[[`path`,{d:`M17.5 19H9a7 7 0 1 1 6.71-9h1.79a4.5 4.5 0 1 1 0 9`,key:`1dankx`}]]};t.node;var n=e(t),r={name:`mic`,size:24,node:[[`path`,{d:`M12 19v3`,key:`npa21l`}],[`path`,{d:`M19 10v2a7 7 0 0 1-14 0v-2`,key:`1vc78b`}],[`rect`,{x:`9`,y:`2`,width:`6`,height:`13`,rx:`3`,key:`s6n7sd`}]]};r.node;var i=e(r);export{n,i as t};
-//# sourceMappingURL=mic-CHJz79yY.js.map

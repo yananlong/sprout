@@ -1,2 +1,0 @@
-import{dt as e,ht as t}from"./index-BcHmxJjC.js";var n=t(e(),1);function r(){let[e,t]=(0,n.useState)(()=>typeof document>`u`?!1:document.documentElement.classList.contains(`dark`));return(0,n.useEffect)(()=>{let e=window.matchMedia(`(prefers-color-scheme: dark)`),n=()=>t(e.matches);return n(),e.addEventListener(`change`,n),()=>e.removeEventListener(`change`,n)},[]),e}export{r as t};
-//# sourceMappingURL=useIsDark-DFOwG8Jk.js.map

@@ -1,2 +1,0 @@
-import{A as e}from"./index-BcHmxJjC.js";var t=`wellness.workout.unit`;function n(){try{return localStorage.getItem(t)===`lb`?`lb`:`kg`}catch{return`kg`}}var r=e((e,r)=>({weightUnit:n(),setWeightUnit:n=>{try{localStorage.setItem(t,n)}catch{}e({weightUnit:n})},rest:null,startRest:(t,n)=>e({rest:{remaining:t,total:t,exerciseId:n}}),tickRest:()=>{let t=r().rest;t&&(t.remaining<=1?e({rest:null}):e({rest:{...t,remaining:t.remaining-1}}))},clearRest:()=>e({rest:null}),skipRest:()=>e({rest:null})}));export{r as t};
-//# sourceMappingURL=workoutStore-IjeYZKr4.js.map
